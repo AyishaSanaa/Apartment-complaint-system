@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartment Complaint System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Apartment Complaint System</h1>
+
+    <h2>Submit a Complaint</h2>
+
+    <form id="complaintForm">
+        <label for="residentName">Resident Name:</label>
+        <input type="text" id="residentName" required>
+
+        <label for="apartment">Apartment:</label>
+        <input type="text" id="apartment" required>
+
+        <label for="complaint">Complaint:</label>
+        <textarea id="complaint" required></textarea>
+        <label for="priority">Priority:</label>
+<select id="priority" required>
+    <option value="">Select priority</option>
+    <option value="Low">Low</option>
+    <option value="Medium">Medium</option>
+    <option value="High">High</option>
+</select>
+<label for="category">Category:</label>
+<select id="category" required>
+    <option value="">Select category</option>
+    <option value="Water & Plumbing">Water & Plumbing</option>
+    <option value="Electricity">Electricity</option>
+    <option value="Lift / Elevator">Lift / Elevator</option>
+    <option value="Security">Security</option>
+    <option value="Parking">Parking</option>
+    <option value="Cleaning & Garbage">Cleaning & Garbage</option>
+    <option value="Maintenance">Maintenance</option>
+    <option value="Noise / Neighbours">Noise / Neighbours</option>
+    <option value="Other">Other</option>
+</select>
+
+        <button type="submit">Submit Complaint</button>
+    </form>
+
+    <h2>Complaints</h2>
+
+    <div id="complaintsList"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
